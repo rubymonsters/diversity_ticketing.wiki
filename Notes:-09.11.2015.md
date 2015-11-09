@@ -2,7 +2,7 @@
 
 * When we reviewed Katrin's pull request, we realised that the error messages on the event form don't appear on the preview page. We can fix this with `event.valid?` and some work in the preview view.
 
-* We fixed [the authentication problem with `events#preview`](https://github.com/rubymonsters/diversity_ticketing/issues/81) – it was not possible for users to preview their event without seeing the HTTP basic auth dialogue.
+* We fixed [the authentication problem with `events#preview`](https://github.com/rubymonsters/diversity_ticketing/pull/87) – it was not possible for users to preview their event without seeing the HTTP basic auth dialogue.
 
 
 
