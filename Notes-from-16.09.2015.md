@@ -60,3 +60,5 @@ Good Idea: to see them fail at least once, to corroborate that we are testing wh
 When the test is not very descriptive, we can write a helper method.  (assert_attribute_valid)
 
 put the methods inside a module so they could be accessed
+
+method admin_login is not an assertion should be placed somewhere else
