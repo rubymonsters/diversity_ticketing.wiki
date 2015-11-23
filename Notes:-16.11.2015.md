@@ -12,7 +12,7 @@ Joe created some tests
 
 tests look like method you name them 
 
-tests/models /event_test.rb 
+tests/models/event_test.rb 
 
 3 formats but they do the same thing. 
 
@@ -49,9 +49,9 @@ instance method hash method  e.g:  #open?
 class method  .method
 
 
-method .valid?  see ->  http://guides.rubyonrails.org/active_record_validations.html#working-with-validation-errors
+`method .valid?`  see ->  http://guides.rubyonrails.org/active_record_validations.html#working-with-validation-errors
 
-event.valid? -> will return true or false
+`event.valid?` -> will return true or false
 
 We want an empty array back because that means no errors. 
 
