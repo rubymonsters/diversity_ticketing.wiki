@@ -27,17 +27,15 @@ very diverse; no convention agreed on what exactly to test
 usually you work with assertions
 testing response code is a decent start :)
 
-We fetch Joe's example from Git Hub. We copy a test in the applications-controller. Then we delete the admin login. We want to test, what non-admins can see.
+We fetch Joe's example from GitHub. We copy a test in the applications-controller. Then we delete the admin login. We want to test, what non-admins can see.
 Run test „Show application to users“: works
 Run test „Ask for event, that doesn't exist“ (pass wrong ID)
 here we work with assert_raises (ActiveRecord::RecordNotFound)
-
-Some developers actually write the test before the code! (e.g. Joe; Matt doesn't ;))
 
 Run test „raise exception if application does not exist“
 we don't need to be logged in
 use post helper
 we have to post the minimum information because of the validations
 
-Usually, you write the code at the same time as the code
-If you test the code only afterward, like we do, then it might seem pointless, because you just test code, that's been working for a long time
+Some developers actually write the test before the code! This helps you decide the functionality of your code before you write it. (Makes you think about what you want to do with your application, before building it.)
+If you test the code only afterwards, like we did, then it might seem pointless, since you'd be testing code that has been working for a while already.
