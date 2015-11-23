@@ -53,11 +53,11 @@ method .valid?  see ->  http://guides.rubyonrails.org/active_record_validations.
 
 event.valid? -> will return true or false
 
-We want an empty array back because an empty army means no errors. 
+We want an empty array back because that means no errors. 
 
-Good Idea: to see them fail at least once, to corroborate that we are testing what  we think we are testing.
+Good Idea: to see them fail at least once, to corroborate that we are testing what we think we are testing.
 
-When the test is not very descriptive, we can write a helper method.  (assert_attribute_valid)
+When the test is not very descriptive, we can write a helper method. (assert_attribute_valid)
 
 put the methods inside a module so they could be accessed
 
