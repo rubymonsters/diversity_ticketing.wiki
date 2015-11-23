@@ -1,5 +1,9 @@
+#Testing
+to get feedback on the functionality of your code.
 
-Test : you want to run it and will confirm if the application works or not. Feedback. 
+- MiniTest: a testing framework built in Ruby.
+
+- Rspec: separate gem -> test library you have to import it.
 
 Unit Test: from the Java world it means you test one behavioral unit from the application. A unit is a conceptual thing. For example “Event” It could be a model, a view or controller. The unit test only tests what that unit does , not the interaction with the system (only one assert) You can write unit tests for models and sometimes for controllers*. Tests are useful because if something breaks you know it, confidence because you understand what needs to be done and how it is done, confident to make changes  (if you break sth you’ll know about it. Technical & Editorial Reasons (Editorial Reasons: How does it work). 
 TDD - Test Driven Development : Approach to use the tests as a design tool to make better decisions. 
@@ -17,10 +21,7 @@ tests/models/event_test.rb
 3 formats but they do the same thing. 
 
 Normally you run the tests before  deploying. 
-
-
-minitest: test framework built into ruby
-Rspec: separate gem -> test library you have to import it. 
+ 
 
 We looked at  the  3 model tests created by Joe and decided to work on the branch Tests
 
