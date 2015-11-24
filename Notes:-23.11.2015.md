@@ -15,14 +15,16 @@ Last week, we were testing models (unit testing), this week it is going to be : 
 * pretend to be user:  send GET request :show for particular event and application via id
 * „admin_login“: pretend, that user is logged in
 
-INFO: Rails Guide Controller Test > Functional test (http://guides.rubyonrails.org/testing.html)
+INFO: [Rails Guide Controller Test > Functional test](http://guides.rubyonrails.org/testing.html)
+
 they test e.g.:
-was the web request successful? 
-was the user redirected to the right page? 
-was the user successfully authenticated? 
-was the correct object stored in the response template? 
-was the appropriate message displayed to the user in the view? 
-Functioal tests are:
+- was the web request successful? 
+- was the user redirected to the right page? 
+- was the user successfully authenticated? 
+- was the correct object stored in the response template? 
+- was the appropriate message displayed to the user in the view? 
+
+Functional tests are:
 very diverse; no convention agreed on what exactly to test
 usually you work with assertions
 testing response code is a decent start :)
