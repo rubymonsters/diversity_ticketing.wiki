@@ -5,7 +5,7 @@
 - Also move any methods that are not assertions from the Minitest::Assertions module to the ActiveSupport::TestCase class (for better code organization)
 
 ## Actual test:
-- Add it to events_controller_test.rb
+[Add it to events_controller_test.rb]
 - Give it a name
 - Assign values to two variables for different events. Make one an approved, the other one an unapproved event (using a modified version of the make_event method that now has default values for fields name and approved)
 - Simulate a get request for the index view
