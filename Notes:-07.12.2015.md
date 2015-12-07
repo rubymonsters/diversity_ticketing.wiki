@@ -20,16 +20,16 @@ We follow the instructions: Getting started: https://docs.travis-ci.com/user/get
 - We looked for the content into the speakerinnen-files and added them to github: git add, commit and push.
 - To see the travis status, you have to sign up with your github account, use: https://travis-ci.org/
 
-## 3. Matt makes a nice presentation about authorization
+## 3. Authorization
 
-Matt posted the slides to the slack-channel.
+Matt makes a nice presentation about authorization and posted the slides to the slack-channel.
 
 ## 4. Topic for next time: picture upload
 
 **Kind of homework:** It would be nice if we read the link Joe posted into the slack channel, this one:
 https://devcenter.heroku.com/articles/direct-to-s3-image-uploads-in-rails
 
-## 5. Start with SessionsController instead of HTTP-Authentication
+## 5. Start with SessionsController
 
 New branch: sessions
 
