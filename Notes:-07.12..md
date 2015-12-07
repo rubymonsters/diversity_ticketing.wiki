@@ -1,4 +1,6 @@
-## 1. Explanation of the pull-request: refactor make_event and make_application methods
+## 1. Explanation of the pull-request
+
+refactor make_event and make_application methods
 
 Problem with the method make_event (always create an event)
 
