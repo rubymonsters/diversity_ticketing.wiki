@@ -25,4 +25,6 @@ Starting styling the content
 - adding padding, white background color and round corners to the category class and also adding a thin line to the border bottom of the h1 (the h1 within the the category class).
 - the h1, h2 (…),  and p elements come with default margin, so we also remove the top margin from all of them for now since the extra margin moves the center element away, which we don’t want. 
 
+current state:
 
+![screenshot](https://monosnap.com/file/eGcTJsNFUaFx7T8rSMtf6QmOA1TSE0.png)
